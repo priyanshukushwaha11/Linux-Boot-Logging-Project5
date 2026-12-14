@@ -1,0 +1,20 @@
+Dec 14 13:06:42 ubuntu-project5 sudo[6544]: priyanshu : TTY=/dev/pts/0 ; PWD=/home/priyanshu/project5 ; USER=root ; COMMAND=/usr/sbin/logrotate -d /etc/logrotate.d/custom_boot
+Dec 14 13:06:42 ubuntu-project5 sudo[6544]: pam_unix(sudo:session): session closed for user root
+Dec 14 13:08:16 ubuntu-project5 sudo[6556]: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+Dec 14 13:08:16 ubuntu-project5 sudo[6556]: priyanshu : TTY=/dev/pts/0 ; PWD=/home/priyanshu/project5 ; USER=root ; COMMAND=/usr/bin/nano /etc/logrotate.d/custom_boot
+Dec 14 13:09:07 ubuntu-project5 sudo[6556]: pam_unix(sudo:session): session closed for user root
+Dec 14 13:09:44 ubuntu-project5 sudo[6568]: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+Dec 14 13:09:44 ubuntu-project5 sudo[6568]: priyanshu : TTY=/dev/pts/0 ; PWD=/home/priyanshu/project5 ; USER=root ; COMMAND=/usr/sbin/logrotate -d /etc/logrotate.d/custom_boot
+Dec 14 13:09:44 ubuntu-project5 sudo[6568]: pam_unix(sudo:session): session closed for user root
+Dec 14 13:10:15 ubuntu-project5 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 14 13:10:15 ubuntu-project5 systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 14 13:10:15 ubuntu-project5 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 14 13:12:04 ubuntu-project5 sudo[6582]: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+Dec 14 13:12:04 ubuntu-project5 sudo[6582]: priyanshu : TTY=/dev/pts/0 ; PWD=/home/priyanshu/project5 ; USER=root ; COMMAND=/usr/bin/cp /etc/default/grub /etc/rsyslog.d/50-custom.conf /etc/logrotate.d/custom_boot /home/priyanshu/project5/
+Dec 14 13:12:04 ubuntu-project5 sudo[6582]: pam_unix(sudo:session): session closed for user root
+Dec 14 13:14:58 ubuntu-project5 sudo[6602]: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+Dec 14 13:14:58 ubuntu-project5 sudo[6602]: priyanshu : TTY=/dev/pts/0 ; PWD=/home/priyanshu/project5 ; USER=root ; COMMAND=/usr/bin/chown priyanshu:priyanshu /home/priyanshu/project6/*
+Dec 14 13:14:58 ubuntu-project5 sudo[6602]: pam_unix(sudo:session): session closed for user root
+Dec 14 13:17:01 ubuntu-project5 CRON[6614]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 14 13:17:01 ubuntu-project5 CRON[6616]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Dec 14 13:17:01 ubuntu-project5 CRON[6614]: pam_unix(cron:session): session closed for user root

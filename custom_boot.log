@@ -1,0 +1,19 @@
+2026-12-14T13:00:12.834752+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:00:12.832531+00:00 ubuntu-project5 kernel: audit: type=1400 audit(1797253212.781:267): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=6512 comm="apparmor_parser"
+2026-12-14T13:01:44.610992+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:01:44.629561+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:03:20.649314+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:05:55.281625+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:06:42.853732+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:06:42.878601+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:08:16.903145+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:09:07.880575+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:09:44.342492+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:09:44.362009+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:12:04.623113+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:12:04.644252+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:14:58.178883+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)
+2026-12-14T13:14:58.225725+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T13:17:01.385933+00:00 ubuntu-project5 CRON[6614]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-14T13:17:01.397546+00:00 ubuntu-project5 CRON[6614]: pam_unix(cron:session): session closed for user root
+2026-12-14T13:19:21.080460+00:00 ubuntu-project5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by priyanshu(uid=1000)

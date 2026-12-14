@@ -1,0 +1,7 @@
+/var/log/custom_boot.log {
+su root syslog
+daily
+rotate 7
+compress
+missingok
+}
